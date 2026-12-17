@@ -1,6 +1,6 @@
 import os
 
-LINE = "I ate the last cookie to end the suspense: it had sat there all evening, daring us."
+LINE = "I ate it to end the suspense: three adults had been 'not wanting it' at it for an hour."
 
 assert 1 <= len(LINE) <= 120
 
