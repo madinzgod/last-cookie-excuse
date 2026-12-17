@@ -1,6 +1,6 @@
 import os
 
-LINE = "In my defence, it was the only thing at Christmas nobody had argued about yet, and I panicked."
+LINE = "Every present had a name tag except that cookie, so I treated it as unclaimed property."
 
 assert 1 <= len(LINE) <= 120
 
