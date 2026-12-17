@@ -1,6 +1,6 @@
 import os
 
-LINE = "Every present had a name tag except that cookie, so I treated it as unclaimed property."
+LINE = "All the gifts had name tags except the last cookie, so I claimed the unclaimed property."
 
 assert 1 <= len(LINE) <= 120
 
