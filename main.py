@@ -1,6 +1,6 @@
 import os
 
-LINE = "I ate it to end the suspense: three adults had been 'not wanting it' at it for an hour."
+LINE = "I took one for the team: now nobody has to perform the 'no, you have it' ballet until New Year."
 
 assert 1 <= len(LINE) <= 120
 
