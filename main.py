@@ -1,20 +1,14 @@
 import os
+from pathlib import Path
 
-# v8 final: the tin's instruction to share is obeyed in form only.
-# Splitting with conscience sounds virtuous, but conscience is an
-# abstract partner who cannot claim a half; the em-dash turn reveals
-# it never showed up, so eating the whole cookie becomes the
-# supposedly reluctant outcome rather than plain greed.
-LINE = "The tin said 'share,' so I split it with my conscience—and conscience never showed up."
-
-assert 1 <= len(LINE) <= 120
+LINE = "Everyone was too polite to take it, so I ended the staring contest and ate the trophy."
 
 
-def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE)
+def main() -> None:
+    configured = os.environ.get("MAKEFUN_OUTPUT_DIR", "").strip()
+    output_dir = Path(configured).expanduser() if configured else Path("/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
