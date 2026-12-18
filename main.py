@@ -1,6 +1,10 @@
 import os
 
-LINE = "All the gifts had name tags except the last cookie, so I claimed the unclaimed property."
+# v7 final: accounting-flavored excuse — the batch count itself is the alibi.
+# Recipe promised a number, the tray delivered one fewer, and the missing
+# unit is framed as a bookkeeping error rather than a theft. "showed up"
+# reads more natural than "arrived" for cookies appearing on a tray.
+LINE = "The recipe said 'makes 24,' but only 23 showed up, so I ate the discrepancy."
 
 assert 1 <= len(LINE) <= 120
 
