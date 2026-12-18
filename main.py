@@ -1,10 +1,11 @@
 import os
 
-# v7 final: accounting-flavored excuse — the batch count itself is the alibi.
-# Recipe promised a number, the tray delivered one fewer, and the missing
-# unit is framed as a bookkeeping error rather than a theft. "showed up"
-# reads more natural than "arrived" for cookies appearing on a tray.
-LINE = "The recipe said 'makes 24,' but only 23 showed up, so I ate the discrepancy."
+# v8 final: the tin's instruction to share is obeyed in form only.
+# Splitting with conscience sounds virtuous, but conscience is an
+# abstract partner who cannot claim a half; the em-dash turn reveals
+# it never showed up, so eating the whole cookie becomes the
+# supposedly reluctant outcome rather than plain greed.
+LINE = "The tin said 'share,' so I split it with my conscience—and conscience never showed up."
 
 assert 1 <= len(LINE) <= 120
 
