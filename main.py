@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "Everyone was too polite to take it, so I ended the staring contest and ate the trophy."
+LINE = "It was the only unwrapped thing left, so I assumed the cookie was a free sample."
 
 
 def main() -> None:
